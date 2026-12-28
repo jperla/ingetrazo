@@ -1004,8 +1004,7 @@ PROVIDER_INFO = {
                "https://aistudio.google.com/app/apikey"),
     "openrouter": ("OpenRouter", "https://openrouter.ai/keys"),
     "trustedrouter": ("TrustedRouter",
-                      "https://trustedrouter.com/console/api-keys"
-                      "?utm_source=ingetrazo"),
+                      "https://trustedrouter.com/console/api-keys"),
     "deepseek": ("DeepSeek", "https://platform.deepseek.com/api_keys"),
     "opencode": ("OpenCode Go", "https://opencode.ai/console"),
     "ollama": ("Local / OpenAI-compatible (Ollama, LM Studio…)",
